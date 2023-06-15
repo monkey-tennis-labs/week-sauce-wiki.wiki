@@ -10,8 +10,10 @@ You are the CEO of a small startup with an innovative new - and potentially lucr
 
 ### Gameplay
 - a variation on a match-three puzzler
-- An order comes in from a client for a rainbow. It specifies what colours the client wants, and in what order
-- Coloured blocks drop from the screen. It also specifies a deadline for the order.
+- An order comes in from a client for a rainbow. 
+- The order specifies what colours the client wants, and in what order. 
+- The order specifies a deadline (time limit) for completion of the order.
+- Coloured blocks drop from the screen. 
 - Stacking three of the same colour together produces a "cloud". A complete cloud will fire a beam of light corresponding to its colour.
 - If the player meets the deadline, Rainbows Inc gets paid
 - If the player misses a deadline, Rainbows Inc gets fined.
