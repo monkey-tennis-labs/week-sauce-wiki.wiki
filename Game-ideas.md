@@ -9,15 +9,18 @@ The near future. Weather has been entirely privatised. Corporations compete in a
 You are the CEO of a small startup with an innovative new - and potentially lucrative - technology that can weave rainbows of any colour, with any number of bands. 
 
 ### Gameplay
-- a variation on a match-three puzzler
+- a variation on a falling-block/tile-match puzzler (Dr Mario, Candy Crush etc)
+- The play area is split into vertical columns (say 12 for now)
 - An order comes in from a client for a rainbow. 
 - The order specifies what colours the client wants, and in what arrangement. 
-- The order specifies a deadline (time limit) for completion of the order.
-- Coloured blocks drop from the screen. 
-- Stacking three of the same colour together produces a "cloud". 
-- A complete cloud fires a beam of light corresponding to its colour, completely and permanently engulfing a column of blocks.
-- The cloud can also be moved across the screen, allowing the player to set the order of colours. But no further blocks will fall in the cloud's column (this increases the difficulty, since there are fewer blocks and less space in which to make matches)
-- If the player meets the deadline, Rainbows Inc gets paid
-- If the player misses a deadline, Rainbows Inc gets fined.
-- The player must stay in business for as long as possible without going bankrupt
+- It also specifies a deadline (time limit) for completion of the order.
+- Coloured pieces drop from the screen, falling into the columns. 
+- Stacking a set number of pieces of the same colour together produces a "cloud". 
+- A complete cloud fires a beam of light corresponding to its colour, completely and permanently engulfing. No further blocks will fall into this column. The column can now also be moved.
+- The player must create clouds and arrange columns in line with the client's order. This completes the order and frees up the columns again. 
+
+### Win/lose conditions
+
+- "Tetris death": If all columns are clogged with pieces, and no further pieces can fall, the player loses 
+- "Bankruptcy": If the player meets an order's deadline, Rainbows Inc gets paid. If the player misses a deadline, Rainbows Inc gets fined. Maybe the player's funds cannot drop below 0? Perhaps the player can use their funds to clear the screen or buy helpful power-ups?  
 
