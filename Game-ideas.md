@@ -16,8 +16,8 @@ You are the CEO of a small startup with an innovative - and potentially lucrativ
 - It also specifies a deadline (time limit) for completion of the order.
 - Coloured pieces drop from the screen, falling into the columns. 
 - Stacking a set number of pieces of the same colour together produces a "cloud". 
-- A complete cloud fires a beam of light corresponding to its colour, completely and permanently engulfing. No further blocks will fall into this column. The column can now also be moved.
-- The player must create clouds and arrange columns in line with the client's order. This completes the order and frees up the columns again. 
+- A complete cloud fires a beam of light corresponding to its colour, completely engulfing a column. No further blocks will fall into this column. The column can now also be moved.
+- The player must create clouds and arrange columns in line with the client's order. Once the player has arranged completed columns to match the client's rainbow, the order is finalised. The columns are cleared and can receive blocks again. 
 
 ### Win/lose conditions
 
