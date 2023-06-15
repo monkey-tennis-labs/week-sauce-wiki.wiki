@@ -1,6 +1,6 @@
 Pitches for Week Sauce games.
 
-# Rainbows Inc
+## Rainbows Inc
 
 ### Setting
 
