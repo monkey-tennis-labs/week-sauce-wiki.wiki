@@ -1,4 +1,4 @@
 
 [[Meeting Notes|meeting-notes]]
 
-[[Game Ideas][Game-ideas]]
+[Game Ideas](Game-ideas)
