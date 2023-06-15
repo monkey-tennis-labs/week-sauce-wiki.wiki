@@ -4,7 +4,7 @@ Pitches for Week Sauce games.
 
 ### Setting
 
-Set in the near future. Weather has been entirely privatised. Corporations compete in an open market to provide bespoke sun, snow, rain, wind and storm systems to clients for both industrial and recreational purposes.
+The near future. Weather has been entirely privatised. Corporations compete in an open market to provide bespoke sun, snow, rain, wind and storm systems to clients for both industrial and recreational purposes.
 
 You are the CEO of a small startup with an innovative new - and potentially lucrative - technology that can weave rainbows of any colour, with any number of bands. 
 
